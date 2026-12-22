@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GRT Office</title>
+<meta name="description" content="Eight office programs that run on your own machine and never open a network connection.">
+<link rel="icon" href="img/icon-paper.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="img/wordmark.svg" alt="GRT"></a>
+    <nav>
+      <a href="office.html" aria-current="page">Office</a>
+      <a href="sentry.html">Sentry</a>
+      <a href="bible.html">Bible</a>
+      <a href="os.html">Snek &amp; Chik OS</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">GRT Office 0.5.0</p>
+      <h1>The office work, <span class="mark">none of the network.</span></h1>
+      <p class="lead">Eight programs for documents, spreadsheets, presentations, PDFs, notes, calendars, databases and diagrams. No cloud, no account, no connection. Ever.</p>
+      <div class="buttons">
+        <a class="button solid" href="#download">Download</a>
+        <a class="button plain" href="https://github.com/Gurtyeahthatguy/GRT.Office">Source</a>
+      </div>
+    </div>
+    <div class="art"><img src="img/hen-helmet.svg" alt="The GRT hen in a yellow hard hat" width="400" height="340"></div>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <p class="eyebrow">The programs</p>
+    <h2>Eight programs, installed one at a time.</h2>
+    <p class="intro">Take only the ones you need. Each is its own small program with its own package.</p>
+    <div class="modules">
+      <div class="module">
+        <img src="img/icon-paper.png" alt="">
+        <h3>GRT Paper</h3>
+        <p>A word processor. Exports a PDF with no metadata in it.</p>
+      </div>
+      <div class="module">
+        <img src="img/icon-grid.png" alt="">
+        <h3>GRT Grid</h3>
+        <p>Spreadsheets with formulas recalculated as you type. It cannot run macros.</p>
+      </div>
+      <div class="module">
+        <img src="img/icon-slides.png" alt="">
+        <h3>GRT Slides</h3>
+        <p>Makes and projects presentations, and exports one HTML file that opens anywhere.</p>
+      </div>
+      <div class="module">
+        <img src="img/icon-read.png" alt="">
+        <h3>GRT Read</h3>
+        <p>Reads and edits PDFs, and rebuilds every file it saves so what you removed is gone.</p>
+      </div>
+      <div class="module">
+        <img src="img/icon-notes.png" alt="">
+        <h3>GRT Notes</h3>
+        <p>Notebooks kept as folders and files on your own disk, searchable across the archive.</p>
+      </div>
+      <div class="module">
+        <img src="img/icon-dates.png" alt="">
+        <h3>GRT Dates</h3>
+        <p>Calendar and tasks: month, week, day and agenda views, repeating events.</p>
+      </div>
+      <div class="module">
+        <img src="img/icon-tables.png" alt="">
+        <h3>GRT Tables</h3>
+        <p>A local database. The designer shows the <code>CREATE TABLE</code> before it runs it.</p>
+      </div>
+      <div class="module">
+        <img src="img/icon-graphs.png" alt="">
+        <h3>GRT Graphs</h3>
+        <p>Diagrams, graphs and node networks, saved in a container any archiver opens.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow">What leaves the machine</p>
+      <h2>Nothing.</h2>
+      <p>No update check and no telemetry. Nothing identifying is written into the programs or into the files they save. Release builds rewrite every build path, so no user name is left in the binary.</p>
+      <p>By 1.0 the suite does everything LibreOffice does, except what would need the network or run code that comes inside a file. Each version adds a share of it.</p>
+    </div>
+    <div class="checks">
+      <div>
+        <pre>./scripts/check-build.sh grt-read</pre>
+        <p>Scans a release binary for absolute build paths, contactable addresses, telemetry libraries and debug symbols.</p>
+      </div>
+      <div>
+        <pre>./scripts/check-weight.sh grt-read</pre>
+        <p>Weighs a program and its packages against a budget. A version that goes over it does not ship.</p>
+      </div>
+      <div>
+        <pre>node scripts/show-metadata.mjs before.pdf
+node scripts/show-metadata.mjs after.pdf</pre>
+        <p>Prints everything identifying a PDF carries, before and after the program touched it.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="download">
+  <div class="wrap">
+    <p class="eyebrow">Download</p>
+    <h2>Version 0.5.0</h2>
+    <p class="intro">For 64-bit Linux and Windows. The <code>.deb</code> carries an AppArmor profile. Every file is listed with its hash in <a href="https://github.com/Gurtyeahthatguy/GRT.Office/releases/download/v0.5.0/SHA256SUMS">SHA256SUMS</a>; building from source is described in <a href="https://github.com/Gurtyeahthatguy/GRT.Office/blob/main/INSTALL.md">INSTALL.md</a>.</p>
+    <div class="scroll">
+      <table class="downloads">
+        <thead>
+          <tr><th>Program</th><th>Linux</th><th></th><th></th><th>Windows</th><th></th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><img src="img/icon-paper.png" alt="">GRT Paper</td>
+            <td><a href="https://github.com/Gurtyeahthatguy/GRT.Office/releases/download/v0.5.0/grt-paper-0.5.0-linux-x86_64.AppImage">AppImage</a></td>
+            <td><a href="https://github.com/Gurtyeahthatguy/GRT.Office/releases/download/v0.5.0/grt-paper-0.5.0-linux-x86_64.deb">.deb</a></td>
+            <td><a href="https://github.com/Gurtyeahthatguy/GRT.Office/releases/download/v0.5.0/grt-paper-0.5.0-linux-x86_64.rpm">.rpm</a></td>
+            <td><a href="https://github.com/Gurtyeahthatguy/GRT.Office/releases/download/v0.5.0/grt-paper-0.5.0-windows-x86_64-setup.exe">Installer</a></td>
+            <td><a href="https://github.com/Gurtyeahthatguy/GRT.Office/releases/download/v0.5.0/grt-paper-0.5.0-windows-x86_64.exe">Portable</a></td>
+          </tr>
+          <tr>
+            <td><img src="img/icon-grid.png" alt="">GRT Grid</td>
+            <td><a href="https://github.com/Gurtyeahthatguy/GRT.Office/releases/download/v0.5.0/grt-grid-0.5.0-linux-x86_64.AppImage">AppImage</a></td>
+            <td><a href="https://github.com/Gurtyeahthatguy/GRT.Office/releases/download/v0.5.0/grt-grid-0.5.0-linux-x86_64.deb">.deb</a></td>
+            <td><a href="https://github.com/Gurtyeahthatguy/GRT.Office/releases/download/v0.5.0/grt-grid-0.5.0-linux-x86_64.rpm">.rpm</a></td>
+            <td><a href="https://github.com/Gurtyeahthatguy/GRT.Office/releases/download/v0.5.0/grt-grid-0.5.0-windows-x86_64-setup.exe">Installer</a></td>
+            <td><a href="https://github.com/Gurtyeahthatguy/GRT.Office/releases/download/v0.5.0/grt-grid-0.5.0-windows-x86_64.exe">Portable</a></td>
+          </tr>
+          <tr>
+            <td><img src="img/icon-slides.png" alt="">GRT Slides</td>
+            <td><a href="https://github.com/Gurtyeahthatguy/GRT.Office/releases/download/v0.5.0/grt-slides-0.5.0-linux-x86_64.AppImage">AppImage</a></td>
+            <td><a href="https://github.com/Gurtyeahthatguy/GRT.Office/releases/download/v0.5.0/grt-slides-0.5.0-linux-x86_64.deb">.deb</a></td>
+            <td><a href="https://github.com/Gurtyeahthatguy/GRT.Office/releases/download/v0.5.0/grt-slides-0.5.0-linux-x86_64.rpm">.rpm</a></td>
+            <td><a href="https://github.com/Gurtyeahthatguy/GRT.Office/releases/download/v0.5.0/grt-slides-0.5.0-windows-x86_64-setup.exe">Installer</a></td>
+            <td><a href="https://github.com/Gurtyeahthatguy/GRT.Office/releases/download/v0.5.0/grt-slides-0.5.0-windows-x86_64.exe">Portable</a></td>
+          </tr>
+          <tr>
+            <td><img src="img/icon-read.png" alt="">GRT Read</td>
+            <td><a href="https://github.com/Gurtyeahthatguy/GRT.Office/releases/download/v0.5.0/grt-read-0.5.0-linux-x86_64.AppImage">AppImage</a></td>
+            <td><a href="https://github.com/Gurtyeahthatguy/GRT.Office/releases/download/v0.5.0/grt-read-0.5.0-linux-x86_64.deb">.deb</a></td>
+            <td><a href="https://github.com/Gurtyeahthatguy/GRT.Office/releases/download/v0.5.0/grt-read-0.5.0-linux-x86_64.rpm">.rpm</a></td>
+            <td><a href="https://github.com/Gurtyeahthatguy/GRT.Office/releases/download/v0.5.0/grt-read-0.5.0-windows-x86_64-setup.exe">Installer</a></td>
+            <td><a href="https://github.com/Gurtyeahthatguy/GRT.Office/releases/download/v0.5.0/grt-read-0.5.0-windows-x86_64.exe">Portable</a></td>
+          </tr>
+          <tr>
+            <td><img src="img/icon-notes.png" alt="">GRT Notes</td>
+            <td><a href="https://github.com/Gurtyeahthatguy/GRT.Office/releases/download/v0.5.0/grt-notes-0.5.0-linux-x86_64.AppImage">AppImage</a></td>
+            <td><a href="https://github.com/Gurtyeahthatguy/GRT.Office/releases/download/v0.5.0/grt-notes-0.5.0-linux-x86_64.deb">.deb</a></td>
+            <td><a href="https://github.com/Gurtyeahthatguy/GRT.Office/releases/download/v0.5.0/grt-notes-0.5.0-linux-x86_64.rpm">.rpm</a></td>
+            <td><a href="https://github.com/Gurtyeahthatguy/GRT.Office/releases/download/v0.5.0/grt-notes-0.5.0-windows-x86_64-setup.exe">Installer</a></td>
+            <td><a href="https://github.com/Gurtyeahthatguy/GRT.Office/releases/download/v0.5.0/grt-notes-0.5.0-windows-x86_64.exe">Portable</a></td>
+          </tr>
+          <tr>
+            <td><img src="img/icon-dates.png" alt="">GRT Dates</td>
+            <td><a href="https://github.com/Gurtyeahthatguy/GRT.Office/releases/download/v0.5.0/grt-dates-0.5.0-linux-x86_64.AppImage">AppImage</a></td>
+            <td><a href="https://github.com/Gurtyeahthatguy/GRT.Office/releases/download/v0.5.0/grt-dates-0.5.0-linux-x86_64.deb">.deb</a></td>
+            <td><a href="https://github.com/Gurtyeahthatguy/GRT.Office/releases/download/v0.5.0/grt-dates-0.5.0-linux-x86_64.rpm">.rpm</a></td>
+            <td><a href="https://github.com/Gurtyeahthatguy/GRT.Office/releases/download/v0.5.0/grt-dates-0.5.0-windows-x86_64-setup.exe">Installer</a></td>
+            <td><a href="https://github.com/Gurtyeahthatguy/GRT.Office/releases/download/v0.5.0/grt-dates-0.5.0-windows-x86_64.exe">Portable</a></td>
+          </tr>
+          <tr>
+            <td><img src="img/icon-tables.png" alt="">GRT Tables</td>
+            <td><a href="https://github.com/Gurtyeahthatguy/GRT.Office/releases/download/v0.5.0/grt-tables-0.5.0-linux-x86_64.AppImage">AppImage</a></td>
+            <td><a href="https://github.com/Gurtyeahthatguy/GRT.Office/releases/download/v0.5.0/grt-tables-0.5.0-linux-x86_64.deb">.deb</a></td>
+            <td><a href="https://github.com/Gurtyeahthatguy/GRT.Office/releases/download/v0.5.0/grt-tables-0.5.0-linux-x86_64.rpm">.rpm</a></td>
+            <td><a href="https://github.com/Gurtyeahthatguy/GRT.Office/releases/download/v0.5.0/grt-tables-0.5.0-windows-x86_64-setup.exe">Installer</a></td>
+            <td><a href="https://github.com/Gurtyeahthatguy/GRT.Office/releases/download/v0.5.0/grt-tables-0.5.0-windows-x86_64.exe">Portable</a></td>
+          </tr>
+          <tr>
+            <td><img src="img/icon-graphs.png" alt="">GRT Graphs</td>
+            <td><a href="https://github.com/Gurtyeahthatguy/GRT.Office/releases/download/v0.5.0/grt-graphs-0.5.0-linux-x86_64.AppImage">AppImage</a></td>
+            <td><a href="https://github.com/Gurtyeahthatguy/GRT.Office/releases/download/v0.5.0/grt-graphs-0.5.0-linux-x86_64.deb">.deb</a></td>
+            <td><a href="https://github.com/Gurtyeahthatguy/GRT.Office/releases/download/v0.5.0/grt-graphs-0.5.0-linux-x86_64.rpm">.rpm</a></td>
+            <td><a href="https://github.com/Gurtyeahthatguy/GRT.Office/releases/download/v0.5.0/grt-graphs-0.5.0-windows-x86_64-setup.exe">Installer</a></td>
+            <td><a href="https://github.com/Gurtyeahthatguy/GRT.Office/releases/download/v0.5.0/grt-graphs-0.5.0-windows-x86_64.exe">Portable</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <p class="motto">Gratis accepistis, gratis date.</p>
+      <p>GRT Office is MIT licensed. Libraries and data from elsewhere keep their own licences, listed in <a href="https://github.com/Gurtyeahthatguy/GRT.Office/blob/main/THIRD-PARTY.md">THIRD-PARTY.md</a>.</p>
+      <p>This site loads nothing from other servers and sets no cookies.</p>
+    </div>
+    <img src="img/wordmark.svg" alt="GRT">
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GRT Snek OS and GRT Chik OS</title>
+<meta name="description" content="Two Debian-based live systems built from one source tree: Snek for every day with privacy defaults, Chik as a hardened workstation.">
+<link rel="icon" href="img/logo-chik.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="img/wordmark.svg" alt="GRT"></a>
+    <nav>
+      <a href="office.html">Office</a>
+      <a href="sentry.html">Sentry</a>
+      <a href="bible.html">Bible</a>
+      <a href="os.html" aria-current="page">Snek &amp; Chik OS</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">GRT Snek OS and GRT Chik OS <span class="tag beta">0.1.0 beta</span></p>
+      <h1>Two systems, <span class="mark">one tree.</span></h1>
+      <p class="lead">Two Debian-based live distributions built from one source tree and two build profiles. Start from a stick, install to disk if you want, and find every GRT program on the medium.</p>
+      <div class="buttons">
+        <a class="button solid" href="#status">Where it stands</a>
+        <a class="button plain" href="#compare">Snek or Chik</a>
+      </div>
+    </div>
+    <div class="art"><img src="img/hen-os.svg" alt="The GRT hen in sunglasses" width="400" height="340"></div>
+  </div>
+</div>
+
+<section id="compare">
+  <div class="wrap">
+    <div class="versus">
+      <div class="side">
+        <img src="img/logo-snek.png" alt="GRT Snek OS logo" width="170" height="170">
+        <h3>GRT Snek OS</h3>
+        <p>A daily driver with privacy defaults. Games run in an isolated Flatpak context.</p>
+      </div>
+      <div class="side">
+        <img src="img/logo-chik.png" alt="GRT Chik OS logo" width="170" height="170">
+        <h3>GRT Chik OS</h3>
+        <p>A hardened workstation, opsec first. No gaming: not a setting, not present.</p>
+      </div>
+    </div>
+    <div class="scroll">
+      <table>
+        <thead><tr><th></th><th>Snek OS</th><th>Chik OS</th></tr></thead>
+        <tbody>
+          <tr><td>Priority order</td><td>Security, OpSec, Gaming, Ease, Light</td><td>Security, OpSec, Ease, Light</td></tr>
+          <tr><td>Proprietary GPU drivers</td><td>Optional, an explicit choice</td><td>Never installed</td></tr>
+          <tr><td>Browsers offered</td><td>Firefox, Tor Browser, Mullvad Browser, Brave</td><td>Firefox (hardened), Tor Browser, Mullvad Browser</td></tr>
+          <tr><td>DNS</td><td>The network's, or DNS over TLS when chosen</td><td>None until chosen; DNS over TLS or through the VPN</td></tr>
+          <tr><td>VPN</td><td>WireGuard file from any provider, kill switch on by default</td><td>The same, kill switch mandatory</td></tr>
+          <tr><td>Persistence</td><td>Live first, optional LUKS</td><td>Live first, optional LUKS, harder warnings</td></tr>
+          <tr><td>Disk install</td><td>Plain</td><td>Encrypted with LUKS2</td></tr>
+          <tr><td>RAM wiped on shutdown</td><td>No</td><td>Yes</td></tr>
+          <tr><td>Unprivileged user namespaces</td><td>Enabled, Flatpak needs them</td><td>Disabled</td></tr>
+          <tr><td>GRT programs</td><td>On the medium, installed one by one when chosen</td><td>The same</td></tr>
+          <tr><td>Antivirus offered</td><td>GRT Sentry, ClamAV, ClamTk</td><td>The same</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note spaced">Neither is Tails. Neither aims at anonymity against a state-level adversary. Chik gets closer than Snek, but if that is your threat model, use Tails or Qubes.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="eyebrow">Tested on every image</p>
+    <h2>Four scripts boot it in a virtual machine.</h2>
+    <p class="intro">Plus a persistence test and a reproducibility check.</p>
+    <div class="features">
+      <div>
+        <h3>test-iso</h3>
+        <p>The boot menu and more than ninety checks on a running system: default-deny firewall both ways, no listening services, kernel hardening, AppArmor, amnesiac boot.</p>
+      </div>
+      <div>
+        <h3>test-install</h3>
+        <p>The installer writes the system to an empty disk, which then boots alone under UEFI with Secure Boot enforcing, through Debian's signed shim.</p>
+      </div>
+      <div>
+        <h3>test-confinement</h3>
+        <p>The GRT programs installed from the medium and run in a desktop session under their AppArmor profiles, in enforce mode, with every denial listed.</p>
+      </div>
+      <div>
+        <h3>test-catalog</h3>
+        <p>Every program the installer offers installs offline from the medium, and no service fails for it. DNS over TLS, the VPN and its kill switch measured on the wire.</p>
+      </div>
+      <div>
+        <h3>test-persistence</h3>
+        <p>Encrypted persistence made by the installer on the stick the system started from, checked across three boots.</p>
+      </div>
+      <div>
+        <h3>Reproducible</h3>
+        <p>Two builds of the same commit give the same image.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="status">
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow">Where it stands</p>
+      <h2>In beta, not released yet.</h2>
+      <p>Both systems build, boot, install and pass the tests above. What is missing before 0.1.0: the test on real hardware, continuous integration and signed checksums, which come with the public repository.</p>
+      <p>There is no image to download yet. When there is, it will be here, with its checksum and the signature to check it against.</p>
+    </div>
+    <div>
+      <p class="eyebrow">Why one tree</p>
+      <p>The hard part of a distribution is not the first image, it is the fourteenth month. Every Debian fix, point release and broken driver has to be carried, once per distribution.</p>
+      <p>One tree with two profiles shares the hardening, the installer and the GRT integration, with a small difference per profile. A change that cannot be written as a profile difference does not belong in the project.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <p class="motto">Gratis accepistis, gratis date.</p>
+      <p>The systems' own components are MIT licensed. Debian and the programs it carries keep their own licences.</p>
+      <p>This site loads nothing from other servers and sets no cookies.</p>
+    </div>
+    <img src="img/wordmark.svg" alt="GRT">
+  </div>
+</footer>
+
+</body>
+</html>

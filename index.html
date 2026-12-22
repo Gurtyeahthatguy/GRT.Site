@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GRT Project</title>
+<meta name="description" content="Free programs that run on your own machine: an office suite, a security scanner, a Bible reader and two Linux systems. No account, no cloud, no telemetry.">
+<link rel="icon" href="img/hen-cap.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="img/wordmark.svg" alt="GRT"></a>
+    <nav>
+      <a href="office.html">Office</a>
+      <a href="sentry.html">Sentry</a>
+      <a href="bible.html">Bible</a>
+      <a href="os.html">Snek &amp; Chik OS</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">GRT Project</p>
+      <h1>Programs that stay on <span class="mark">your machine.</span></h1>
+      <p class="lead">An office suite, a security scanner, a Bible reader and two Linux systems to run them on. No account, no cloud, no telemetry. Every claim comes with the script that checks it.</p>
+      <div class="buttons">
+        <a class="button solid" href="#programs">The programs</a>
+        <a class="button plain" href="https://github.com/Gurtyeahthatguy">Source on GitHub</a>
+      </div>
+    </div>
+    <div class="art"><img src="img/nest.svg" alt="The GRT hen asleep on her nest, beside two eggs" width="400" height="320"></div>
+  </div>
+</div>
+
+<section class="band">
+  <div class="wrap">
+    <div class="principles">
+      <div>
+        <h3>Local</h3>
+        <p>No cloud and no account. Your files and your data stay on the disk they were made on.</p>
+      </div>
+      <div>
+        <h3>Light</h3>
+        <p>Programs measured in megabytes, not gigabytes. A version over its weight budget does not ship.</p>
+      </div>
+      <div>
+        <h3>Traceless</h3>
+        <p>Nothing identifying is added to the programs or to the files they write.</p>
+      </div>
+      <div>
+        <h3>Open</h3>
+        <p>MIT licence, source public. A privacy tool nobody can inspect does not deserve trust.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="programs">
+  <div class="wrap">
+    <p class="eyebrow">The family</p>
+    <h2>One hen, four eggs.</h2>
+    <p class="intro">Each is its own project with its own repository. They share the same rules and the same way of proving them.</p>
+    <div class="family">
+      <a class="card" href="office.html">
+        <img src="img/icon-paper.png" alt="">
+        <div>
+          <h3>GRT Office</h3>
+          <p>Eight programs for documents, spreadsheets, slides, PDFs, notes, calendars, databases and diagrams. It never touches the network.</p>
+          <span class="tag">0.5.0</span> <span class="tag ok">Linux, Windows</span>
+        </div>
+      </a>
+      <a class="card" href="sentry.html">
+        <img src="img/icon-sentry.png" alt="">
+        <div>
+          <h3>GRT Sentry</h3>
+          <p>A security scanner for the machine it runs on: files, connections, processes, rootkits, startup entries and more, with something to do about each finding.</p>
+          <span class="tag">0.5.0</span> <span class="tag ok">Linux, Windows</span>
+        </div>
+      </a>
+      <a class="card" href="bible.html">
+        <img src="img/icon-bible.png" alt="">
+        <div>
+          <h3>GRT Bible</h3>
+          <p>The 73-book Catholic canon in eight translations, with study packs, Greek and Hebrew word by word, and the day's liturgy. Offline.</p>
+          <span class="tag">0.5.0</span> <span class="tag ok">Linux, Windows, Android</span>
+        </div>
+      </a>
+      <a class="card" href="os.html">
+        <span class="pair"><img src="img/logo-snek.png" alt=""><img src="img/logo-chik.png" alt=""></span>
+        <div>
+          <h3>GRT Snek OS and Chik OS</h3>
+          <p>Two Debian live systems from one source tree: Snek for every day with privacy defaults, Chik as a hardened workstation. The GRT programs come on the medium.</p>
+          <span class="tag beta">0.1.0 beta</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow">Checking, not believing</p>
+      <h2>Every repository carries its own proof.</h2>
+      <p>The first script reads a release binary and reports build paths, contactable addresses, telemetry libraries and debug symbols. The strings it tolerates are in a plain text file, each with a written reason.</p>
+      <p>The second runs the program under <code>strace</code> and lists every socket it opens. Use it normally, close it, read the list. For GRT Office the expected list holds no internet socket at all.</p>
+    </div>
+    <div>
+      <pre>./scripts/check-build.sh   &lt;binary&gt;
+./scripts/check-network.sh &lt;binary&gt;</pre>
+      <p class="note">Every Linux package carries an AppArmor profile. On Snek OS and Chik OS each GRT program is installed from the medium and run under it, in enforce mode, and every denial is listed.</p>
+    </div>
+  </div>
+</section>
+
+<section id="people">
+  <div class="wrap">
+    <p class="eyebrow">Contributors</p>
+    <h2>The people behind GRT.</h2>
+    <p class="intro">Everyone who wrote, drew, tested or translated part of it.</p>
+    <div class="people">
+      <a class="person" href="https://github.com/Gurtyeahthatguy">
+        <img src="img/people/gurtyeahthatguy.png" alt="" width="256" height="256">
+        <h3>Gurt</h3>
+        <p>@Gurtyeahthatguy</p>
+      </a>
+      <a class="person" href="https://github.com/MaxHughesAnCap">
+        <img src="img/people/maxhughesancap.png" alt="" width="256" height="256">
+        <h3>Max Hughes</h3>
+        <p>@MaxHughesAnCap</p>
+      </a>
+      <a class="person" href="https://github.com/sofialas">
+        <img src="img/people/sofialas.png" alt="" width="420" height="420">
+        <h3>sofialas</h3>
+        <p>@sofialas</p>
+      </a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <p class="motto">Gratis accepistis, gratis date.</p>
+      <p>GRT Project, 2026. Every program is MIT licensed.</p>
+      <p>This site loads nothing from other servers and sets no cookies.</p>
+    </div>
+    <img src="img/wordmark.svg" alt="GRT">
+  </div>
+</footer>
+
+</body>
+</html>

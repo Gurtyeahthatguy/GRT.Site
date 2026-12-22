@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GRT Sentry</title>
+<meta name="description" content="A security scanner for the machine it runs on. Offline rules, quarantine before deletion, and a firewall it drives rather than replaces.">
+<link rel="icon" href="img/icon-sentry.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="img/wordmark.svg" alt="GRT"></a>
+    <nav>
+      <a href="office.html">Office</a>
+      <a href="sentry.html" aria-current="page">Sentry</a>
+      <a href="bible.html">Bible</a>
+      <a href="os.html">Snek &amp; Chik OS</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">GRT Sentry 0.5.0</p>
+      <h1>One answer for <span class="mark">the whole machine.</span></h1>
+      <p class="lead">A security scanner for the computer it runs on. It opens, checks, shows what it found, and offers something to do about each thing.</p>
+      <div class="buttons">
+        <a class="button solid" href="#download">Download</a>
+        <a class="button plain" href="https://github.com/Gurtyeahthatguy/GRT.Sentry">Source</a>
+      </div>
+    </div>
+    <div class="art"><img src="img/hen-sentry.svg" alt="The GRT hen in glasses, holding a magnifying glass" width="400" height="340"></div>
+  </div>
+</div>
+
+<section class="band">
+  <div class="wrap">
+    <div class="principles">
+      <div>
+        <h3>Offline first</h3>
+        <p>Files are judged by rules that ship with the program. VirusTotal adds its engines when given a key; nothing depends on it.</p>
+      </div>
+      <div>
+        <h3>On demand</h3>
+        <p>Nothing runs in the background unless it is switched on.</p>
+      </div>
+      <div>
+        <h3>It remembers</h3>
+        <p>Every problem carries its history. What was set aside stays aside until it changes.</p>
+      </div>
+      <div>
+        <h3>Reversible</h3>
+        <p>Quarantine before deletion, an undo log, and a firewall it drives rather than replaces.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="eyebrow">What it checks</p>
+    <h2>Twelve places a problem hides.</h2>
+    <p class="intro">Each finding says what it is, why it matters and what can be done about it. Something already seen is not reported again as if it were new.</p>
+    <div class="features">
+      <div>
+        <h3>Files</h3>
+        <p>Downloads run through YARA rules, archives opened in memory three levels down. Decompression bombs reported, never unpacked.</p>
+      </div>
+      <div>
+        <h3>Connections</h3>
+        <p>Open sockets matched to their process. Addresses this machine never talked to are marked and placed with an offline database.</p>
+      </div>
+      <div>
+        <h3>Processes</h3>
+        <p>Programs deleted from the disk, held only in memory, or running from a folder anyone can write to.</p>
+      </div>
+      <div>
+        <h3>Rootkits</h3>
+        <p>The kernel asked twice. A process, port or module missing from one listing and present in the other.</p>
+      </div>
+      <div>
+        <h3>Startup entries</h3>
+        <p>Services, cron, desktop entries, boot modules, shell start files. Only what is new gets reported.</p>
+      </div>
+      <div>
+        <h3>Logins and accounts</h3>
+        <p>Failed logins per address, a second root account, a user who starts using sudo, an SSH login at an odd hour.</p>
+      </div>
+      <div>
+        <h3>Browser extensions</h3>
+        <p>Firefox and the Chromium family. One that did not come from the store is reported until accepted.</p>
+      </div>
+      <div>
+        <h3>Privileged files</h3>
+        <p>Set-user-ID programs and file capabilities, above all on programs that can be asked to start a shell.</p>
+      </div>
+      <div>
+        <h3>System folders</h3>
+        <p>Files in <code>/usr/bin</code> that no package installed, and changes to the parts of <code>/etc</code> that decide who gets in.</p>
+      </div>
+      <div>
+        <h3>Open doors</h3>
+        <p>About fifty settings checks: SSH, sudo, kernel, PAM, file permissions, shares. On Windows, the registry.</p>
+      </div>
+      <div>
+        <h3>Packaged programs</h3>
+        <p>Every program in <code>bin</code> and <code>sbin</code>, and every PAM module, compared with the hash its package recorded.</p>
+      </div>
+      <div>
+        <h3>Pending updates</h3>
+        <p>What the package tool has a newer version for. It shows the list and the command and installs nothing.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow">What leaves the machine</p>
+      <h2>A hash, if you ask for it.</h2>
+      <div class="scroll">
+        <table class="leaves">
+          <thead><tr><th>What</th><th>Where</th><th>When</th></tr></thead>
+          <tbody>
+            <tr><td>The SHA-256 of a file, which cannot be turned back into it</td><td>VirusTotal</td><td>During a scan, if an API key is set</td></tr>
+            <tr><td>The contents of a file</td><td>VirusTotal</td><td>Only by pressing Send for analysis and confirming</td></tr>
+            <tr class="nothing"><td>Nothing else</td><td></td><td></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Locating an IP address uses a database file on disk, not a lookup service, because a lookup service would learn every address the machine talks to.</p>
+    </div>
+    <div class="checks">
+      <div>
+        <pre>./scripts/check-build.sh src-tauri/target/release/grt-sentry</pre>
+        <p>Reports build paths, contactable addresses, telemetry libraries, debug symbols and anything shaped like an embedded credential.</p>
+      </div>
+      <div>
+        <pre>./scripts/check-network.sh src-tauri/target/release/grt-sentry</pre>
+        <p>Runs the program under <code>strace</code> and lists every address it opened a socket to. The expected answer is VirusTotal, and only with a key.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="eyebrow">Linux and Windows</p>
+    <h2>The same program, different answers.</h2>
+    <p class="intro">Where Windows cannot answer a question, the program says so instead of pretending.</p>
+    <div class="scroll">
+      <table>
+        <thead><tr><th></th><th>Linux</th><th>Windows</th></tr></thead>
+        <tbody>
+          <tr><td>Files, rules, archives, quarantine</td><td>the same</td><td>the same</td></tr>
+          <tr><td>Open connections</td><td><code>/proc/net</code></td><td>the Win32 socket table, TCP only</td></tr>
+          <tr><td>Block an address</td><td>an nftables set</td><td>a Defender Firewall rule</td></tr>
+          <tr><td>Failed logins</td><td><code>auth.log</code> or the journal</td><td>Security event log, event 4625</td></tr>
+          <tr><td>Startup entries</td><td>desktop files, user units, cron</td><td>Run keys, Startup folder, scheduled tasks</td></tr>
+          <tr><td>Confinement</td><td>the AppArmor profile in the <code>.deb</code></td><td>libraries only from this machine, System32 first</td></tr>
+          <tr><td>Pending updates</td><td><code>apt</code>, security pocket only</td><td><code>winget</code></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="eyebrow">Limits</p>
+    <h2>What it does not do.</h2>
+    <ul class="limits">
+      <li>A scanner that arrives after the fact takes the machine as it finds it. On a machine already suspected of being compromised, investigate from outside it.</li>
+      <li>The rules are a few dozen, written to catch the obvious shapes. They are not a signature database and do not name malware families.</li>
+      <li>VirusTotal knows about files, not behaviour. A file nobody has seen is reported as exactly that: an absence of information, not a clean bill of health.</li>
+      <li>An ordinary user sees only part of the machine. <code>sudo grt-sentry --scan</code> sees all of it.</li>
+      <li>A rootkit in the kernel can lie to both listings at once. For those, boot from a live USB and look from outside.</li>
+      <li>The Windows build has never been run by a person. It compiles and the shared logic is tested, but treat it as one to try rather than one to rely on.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="download">
+  <div class="wrap">
+    <p class="eyebrow">Download</p>
+    <h2>Version 0.5.0</h2>
+    <p class="intro">For 64-bit Linux and Windows. Every file is listed with its hash in <a href="https://github.com/Gurtyeahthatguy/GRT.Sentry/releases/download/v0.5.0/SHA256SUMS">SHA256SUMS</a>; building from source is described in <a href="https://github.com/Gurtyeahthatguy/GRT.Sentry/blob/main/INSTALL.md">INSTALL.md</a>.</p>
+    <div class="scroll">
+      <table class="downloads">
+        <thead><tr><th>Program</th><th>Linux</th><th></th><th></th><th>Windows</th><th></th></tr></thead>
+        <tbody>
+          <tr>
+            <td><img src="img/icon-sentry.png" alt="">GRT Sentry</td>
+            <td><a href="https://github.com/Gurtyeahthatguy/GRT.Sentry/releases/download/v0.5.0/grt-sentry-0.5.0-linux-x86_64.AppImage">AppImage</a></td>
+            <td><a href="https://github.com/Gurtyeahthatguy/GRT.Sentry/releases/download/v0.5.0/grt-sentry-0.5.0-linux-x86_64.deb">.deb</a></td>
+            <td><a href="https://github.com/Gurtyeahthatguy/GRT.Sentry/releases/download/v0.5.0/grt-sentry-0.5.0-linux-x86_64.rpm">.rpm</a></td>
+            <td><a href="https://github.com/Gurtyeahthatguy/GRT.Sentry/releases/download/v0.5.0/grt-sentry-0.5.0-windows-x86_64-setup.exe">Installer</a></td>
+            <td><a href="https://github.com/Gurtyeahthatguy/GRT.Sentry/releases/download/v0.5.0/grt-sentry-0.5.0-windows-x86_64.exe">Portable</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <p class="motto">Gratis accepistis, gratis date.</p>
+      <p>GRT Sentry is MIT licensed. It belongs to the GRT family but is separate from GRT Office, which promises it never touches the network.</p>
+      <p>This site loads nothing from other servers and sets no cookies.</p>
+    </div>
+    <img src="img/wordmark.svg" alt="GRT">
+  </div>
+</footer>
+
+</body>
+</html>
