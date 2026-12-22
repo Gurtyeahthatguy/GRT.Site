@@ -313,6 +313,7 @@ footer .contact ul {
   gap: 6px 18px;
 }
 footer .contact a { font-weight: bold; }
+footer .contact .handle { color: var(--paper); font-size: 14px; }
 
 @media (max-width: 900px) {
   .hero .wrap, .split { grid-template-columns: 1fr; }
