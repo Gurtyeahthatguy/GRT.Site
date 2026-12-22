@@ -30,7 +30,7 @@ The program icons are copied from each repository's `src-tauri/icons/128x128.png
 
 ## A new version
 
-The download links name the version in full. For a new release, replace `0.5.0` in the page of that program.
+The download links name the version in full. For a new release, replace the old version number in the page of that program.
 
 ## Contributors
 

@@ -27,12 +27,13 @@
 <div class="hero">
   <div class="wrap">
     <div>
-      <p class="eyebrow">GRT Snek OS and GRT Chik OS <span class="tag beta">0.1.0 beta</span></p>
+      <p class="eyebrow">GRT Snek OS and GRT Chik OS 0.1.0</p>
       <h1>Two systems, <span class="mark">one tree.</span></h1>
       <p class="lead">Two Debian-based live distributions built from one source tree and two build profiles. Start from a stick, install to disk if you want, and find every GRT program on the medium.</p>
       <div class="buttons">
-        <a class="button solid" href="#status">Where it stands</a>
+        <a class="button solid" href="#download">Download</a>
         <a class="button plain" href="#compare">Snek or Chik</a>
+        <a class="button plain" href="https://github.com/Gurtyeahthatguy/GRT.OS">Source</a>
       </div>
     </div>
     <div class="art"><img src="img/hen-os.svg" alt="The GRT hen in sunglasses" width="400" height="340"></div>
@@ -109,13 +110,40 @@
   </div>
 </section>
 
-<section id="status">
+<section id="download">
+  <div class="wrap">
+    <p class="eyebrow">Download</p>
+    <h2>Version 0.1.0</h2>
+    <p class="intro">For 64-bit PCs. Both boot with Secure Boot on, through Debian's signed shim. Every file is listed with its hash in <a href="https://github.com/Gurtyeahthatguy/GRT.OS/releases/download/v0.1.0/SHA256SUMS">SHA256SUMS</a>; the source is on <a href="https://github.com/Gurtyeahthatguy/GRT.OS">GitHub</a>.</p>
+    <div class="scroll">
+      <table class="downloads">
+        <thead><tr><th>System</th><th>Image</th><th>Size</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><img src="img/logo-snek.png" alt="">GRT Snek OS</td>
+            <td><a href="https://github.com/Gurtyeahthatguy/GRT.OS/releases/download/v0.1.0/grt-snek-os-0.1.0-amd64.iso">grt-snek-os-0.1.0-amd64.iso</a></td>
+            <td>about 1.8 GB</td>
+          </tr>
+          <tr>
+            <td><img src="img/logo-chik.png" alt="">GRT Chik OS</td>
+            <td><a href="https://github.com/Gurtyeahthatguy/GRT.OS/releases/download/v0.1.0/grt-chik-os-0.1.0-amd64.iso">grt-chik-os-0.1.0-amd64.iso</a></td>
+            <td>about 1.6 GB</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section>
   <div class="wrap split">
     <div>
-      <p class="eyebrow">Where it stands</p>
-      <h2>In beta, not released yet.</h2>
-      <p>Both systems build, boot, install and pass the tests above. What is missing before 0.1.0: the test on real hardware, continuous integration and signed checksums, which come with the public repository.</p>
-      <p>There is no image to download yet. When there is, it will be here, with its checksum and the signature to check it against.</p>
+      <p class="eyebrow">Starting it</p>
+      <h2>From a USB stick.</h2>
+      <p>Check the image against the list, then write it to a stick of 4 GB or more. Everything on the stick is erased.</p>
+      <pre>sha256sum -c SHA256SUMS --ignore-missing
+sudo dd if=grt-chik-os-0.1.0-amd64.iso of=/dev/sdX bs=4M conv=fsync</pre>
+      <p>Replace <code>/dev/sdX</code> with the stick, not a disk you want to keep. On Windows, any image writer that writes in DD mode does the same. Start the computer from the stick: the system runs live, and the installer puts it on a disk when asked.</p>
     </div>
     <div>
       <p class="eyebrow">Why one tree</p>
@@ -141,6 +169,7 @@
         <li><a href="https://github.com/Gurtyeahthatguy/GRT.Office/issues">GRT Office</a></li>
         <li><a href="https://github.com/Gurtyeahthatguy/GRT.Sentry/issues">GRT Sentry</a></li>
         <li><a href="https://github.com/Gurtyeahthatguy/GRT.Bible/issues">GRT Bible</a></li>
+        <li><a href="https://github.com/Gurtyeahthatguy/GRT.OS/issues">Snek &amp; Chik OS</a></li>
         <li><a href="https://github.com/Gurtyeahthatguy/GRT.Site/issues">This site</a></li>
       </ul>
       <p>On Discord: <code class="handle">jabo_.</code></p>
