@@ -26,10 +26,6 @@ def hen(**kw):
     return draw
 
 
-def wordmark(ctx):
-    text(ctx, "GRT", 150, 64, 120, YELLOW, BLACKLETTER)
-
-
 def nest(ctx):
     for k in range(9):
         line(ctx, [(30 + k * 40, 300), (60 + k * 40, 280), (90 + k * 40, 300)], hexc("8a5a2a"), 7, seed=0, base=900 + k * 7)
@@ -45,7 +41,6 @@ def person(ctx):
     egg(ctx, 100, 112, 1.1, 0.0)
 
 
-svg("wordmark.svg", 300, 128, wordmark)
 svg("hen-cap.svg", 400, 340, hen(legs=True, hat="cap", eye="happy"))
 svg("hen-helmet.svg", 400, 340, hen(legs=True, hat="helmet", eye="angry"))
 svg("hen-sentry.svg", 400, 340, hen(legs=True, hat="glasses", held=held_magnifier, wing=0.6, face=-1))
