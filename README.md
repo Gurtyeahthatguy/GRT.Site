@@ -20,7 +20,7 @@ python3 -m http.server 8140 --directory .
 
 ## The pictures
 
-The logo in `img/` (`grt-logo.svg`, `grt-mark.svg`, `grt-lockup.svg`) is traced from a hand drawing. The hens are drawn by `tools/draw.py` with the engine of GRT Video, which must sit beside this folder:
+The logo in `img/` (`grt-logo.svg`, `grt-mark.svg`, `grt-lockup.svg`) is traced from a hand drawing. The hens are the same drawing, dressed by `tools/draw.py` with the props of GRT Video. The folders `GRT Logo` and `GRT Video` must sit beside this one:
 
 ```bash
 python3 tools/draw.py
