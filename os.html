@@ -33,7 +33,7 @@
       <div class="buttons">
         <a class="button solid" href="#download">Download</a>
         <a class="button plain" href="#compare">Snek or Chik</a>
-        <a class="button plain" href="https://github.com/Gurtyeahthatguy/GRT.OS">Source</a>
+        <a class="button plain" href="https://github.com/Gurtyeahthatguy/GRT.OS-Snek-Chik">Source</a>
       </div>
     </div>
     <div class="art"><img src="img/hen-os.svg" alt="The GRT hen in sunglasses" width="400" height="340"></div>
@@ -114,19 +114,19 @@
   <div class="wrap">
     <p class="eyebrow">Download</p>
     <h2>Version 0.1.0</h2>
-    <p class="intro">For 64-bit PCs. Both boot with Secure Boot on, through Debian's signed shim. Every file is listed with its hash in <a href="https://github.com/Gurtyeahthatguy/GRT.OS/releases/download/v0.1.0/SHA256SUMS">SHA256SUMS</a>; the source is on <a href="https://github.com/Gurtyeahthatguy/GRT.OS">GitHub</a>.</p>
+    <p class="intro">For 64-bit PCs. Both boot with Secure Boot on, through Debian's signed shim. Every file is listed with its hash in <a href="https://github.com/Gurtyeahthatguy/GRT.OS-Snek-Chik/releases/download/v0.1.0/SHA256SUMS">SHA256SUMS</a>; the source is on <a href="https://github.com/Gurtyeahthatguy/GRT.OS-Snek-Chik">GitHub</a>.</p>
     <div class="scroll">
       <table class="downloads">
         <thead><tr><th>System</th><th>Image</th><th>Size</th></tr></thead>
         <tbody>
           <tr>
             <td><img src="img/logo-snek.png" alt="">GRT Snek OS</td>
-            <td><a href="https://github.com/Gurtyeahthatguy/GRT.OS/releases/download/v0.1.0/grt-snek-os-0.1.0-amd64.iso">grt-snek-os-0.1.0-amd64.iso</a></td>
+            <td><a href="https://github.com/Gurtyeahthatguy/GRT.OS-Snek-Chik/releases/download/v0.1.0/grt-snek-os-0.1.0-amd64.iso">grt-snek-os-0.1.0-amd64.iso</a></td>
             <td>about 1.8 GB</td>
           </tr>
           <tr>
             <td><img src="img/logo-chik.png" alt="">GRT Chik OS</td>
-            <td><a href="https://github.com/Gurtyeahthatguy/GRT.OS/releases/download/v0.1.0/grt-chik-os-0.1.0-amd64.iso">grt-chik-os-0.1.0-amd64.iso</a></td>
+            <td><a href="https://github.com/Gurtyeahthatguy/GRT.OS-Snek-Chik/releases/download/v0.1.0/grt-chik-os-0.1.0-amd64.iso">grt-chik-os-0.1.0-amd64.iso</a></td>
             <td>about 1.6 GB</td>
           </tr>
         </tbody>
@@ -153,6 +153,22 @@ sudo dd if=grt-chik-os-0.1.0-amd64.iso of=/dev/sdX bs=4M conv=fsync</pre>
   </div>
 </section>
 
+<section>
+  <div class="wrap">
+    <p class="eyebrow">Known limits</p>
+    <h2>Before you use it.</h2>
+    <ul class="limits">
+      <li>It has been tested in virtual machines, not yet on many real computers. Wi-Fi, sound, suspend and screens may misbehave on yours.</li>
+      <li>The NVIDIA driver on Snek has never been tried on a real card, and the VPN never with a real provider.</li>
+      <li>The browsers are not confined by AppArmor; they rely on their own sandboxes. Tor bridges and Snowflake are blocked by the firewall.</li>
+      <li>No printing, by design. No Bluetooth: not yet on Snek, never on Chik.</li>
+      <li>Coming from a beta, install again: images built before 31 December 2026 left the live session's root access on the installed disk.</li>
+      <li><code>SHA256SUMS</code> is not signed yet: it says the download is whole, not who made it.</li>
+    </ul>
+    <p>The full list is in the <a href="https://github.com/Gurtyeahthatguy/GRT.OS-Snek-Chik/releases/tag/v0.1.0">release notes</a>.</p>
+  </div>
+</section>
+
 </main>
 
 <footer>
@@ -169,11 +185,11 @@ sudo dd if=grt-chik-os-0.1.0-amd64.iso of=/dev/sdX bs=4M conv=fsync</pre>
         <li><a href="https://github.com/Gurtyeahthatguy/GRT.Office/issues">GRT Office</a></li>
         <li><a href="https://github.com/Gurtyeahthatguy/GRT.Sentry/issues">GRT Sentry</a></li>
         <li><a href="https://github.com/Gurtyeahthatguy/GRT.Bible/issues">GRT Bible</a></li>
-        <li><a href="https://github.com/Gurtyeahthatguy/GRT.OS/issues">Snek &amp; Chik OS</a></li>
+        <li><a href="https://github.com/Gurtyeahthatguy/GRT.OS-Snek-Chik/issues">Snek &amp; Chik OS</a></li>
         <li><a href="https://github.com/Gurtyeahthatguy/GRT.Site/issues">This site</a></li>
       </ul>
       <p>On Discord: <code class="handle">jabo_.</code></p>
-      <p>A security flaw is never a public issue: say in a short issue that you have one, without details, and you will be asked where to send it.</p>
+      <p>A security flaw is never a public issue: <a href="https://github.com/Gurtyeahthatguy/GRT.OS-Snek-Chik/security/advisories/new">report it privately</a>.</p>
     </div>
     <img src="img/wordmark.svg" alt="GRT">
   </div>
